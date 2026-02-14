@@ -58,7 +58,7 @@ struct BasketballView: View {
                     .background(.white)
                 }
 
-                FloatingTabBar(selectedTab: $selectedTab, context: .sport)
+                FloatingTabBarView(selectedTab: $selectedTab, context: .sport)
             }
             .ignoresSafeArea(edges: .bottom)
         }

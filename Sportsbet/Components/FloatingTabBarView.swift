@@ -74,7 +74,7 @@ enum TabBarContext {
     }
 }
 
-struct FloatingTabBar: View {
+struct FloatingTabBarView: View {
     @Binding var selectedTab: TabItem?
     var context: TabBarContext = .home
     @Namespace private var highlight
@@ -196,7 +196,7 @@ struct FloatingTabBar: View {
         Color.white.ignoresSafeArea()
         VStack {
             Spacer()
-            FloatingTabBar(selectedTab: .constant(.heart))
+            FloatingTabBarView(selectedTab: .constant(.heart))
         }
     }
 }

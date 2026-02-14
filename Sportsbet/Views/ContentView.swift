@@ -33,7 +33,7 @@ struct ContentView: View {
                     .background(.white)
                 }
 
-                FloatingTabBar(selectedTab: $selectedTab)
+                FloatingTabBarView(selectedTab: $selectedTab)
             }
             .ignoresSafeArea(edges: .bottom)
         }

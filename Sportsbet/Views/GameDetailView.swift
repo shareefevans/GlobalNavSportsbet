@@ -82,7 +82,7 @@ struct GameDetailView: View {
                 .background(.white)
             }
 
-            FloatingTabBar(selectedTab: $selectedTab, context: .gameDetail)
+            FloatingTabBarView(selectedTab: $selectedTab, context: .gameDetail)
         }
         .ignoresSafeArea(edges: .bottom)
     }

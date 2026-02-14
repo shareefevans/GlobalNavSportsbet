@@ -8,33 +8,28 @@
 
 /* Begin PBXBuildFile section */
 		AA000001 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000001 /* App.swift */; };
-		AA000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000002 /* ContentView.swift */; };
 		AA000003 /* CardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000003 /* CardView.swift */; };
 		AA000004 /* CarouselView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000004 /* CarouselView.swift */; };
-		AA000005 /* FloatingTabBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000005 /* FloatingTabBar.swift */; };
+		AA000005 /* FloatingTabBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000005 /* FloatingTabBarView.swift */; };
 		AA000006 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AB000006 /* Assets.xcassets */; };
 		AA000007 /* FeaturedCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000007 /* FeaturedCardView.swift */; };
 		AA000008 /* HeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000008 /* HeaderView.swift */; };
-		AA000009 /* FavoritesModal.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB000009 /* FavoritesModal.swift */; };
 		AA00000A /* VideoCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB00000A /* VideoCardView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		AB000001 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
-		AB000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		AB000003 /* CardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardView.swift; sourceTree = "<group>"; };
 		AB000004 /* CarouselView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CarouselView.swift; sourceTree = "<group>"; };
-		AB000005 /* FloatingTabBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingTabBar.swift; sourceTree = "<group>"; };
+		AB000005 /* FloatingTabBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingTabBarView.swift; sourceTree = "<group>"; };
 		AB000006 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		AB000007 /* FeaturedCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeaturedCardView.swift; sourceTree = "<group>"; };
 		AB000008 /* HeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeaderView.swift; sourceTree = "<group>"; };
-		AB000009 /* FavoritesModal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesModal.swift; sourceTree = "<group>"; };
 		AB00000A /* VideoCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoCardView.swift; sourceTree = "<group>"; };
 		AC000001 /* Sportsbet.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Sportsbet.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		7BE726E02F3F01870003F2B8 /* ColorExtensions */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = ColorExtensions; sourceTree = "<group>"; };
 		7BE726EE2F3F28CB0003F2B8 /* Views */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Views; sourceTree = "<group>"; };
 		7BE726F22F3F28EA0003F2B8 /* Modals */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Modals; sourceTree = "<group>"; };
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -63,11 +58,9 @@
 			children = (
 				7BE726EE2F3F28CB0003F2B8 /* Views */,
 				7BE726F22F3F28EA0003F2B8 /* Modals */,
-				7BE726E02F3F01870003F2B8 /* ColorExtensions */,
 				AE000003 /* Components */,
 				AB000006 /* Assets.xcassets */,
 				AB000001 /* App.swift */,
-				AB000002 /* ContentView.swift */,
 			);
 			path = Sportsbet;
 			sourceTree = "<group>";
@@ -77,10 +70,9 @@
 			children = (
 				AB000003 /* CardView.swift */,
 				AB000004 /* CarouselView.swift */,
-				AB000005 /* FloatingTabBar.swift */,
+				AB000005 /* FloatingTabBarView.swift */,
 				AB000007 /* FeaturedCardView.swift */,
 				AB000008 /* HeaderView.swift */,
-				AB000009 /* FavoritesModal.swift */,
 				AB00000A /* VideoCardView.swift */,
 			);
 			path = Components;
@@ -111,6 +103,7 @@
 			);
 			fileSystemSynchronizedGroups = (
 				7BE726EE2F3F28CB0003F2B8 /* Views */,
+				7BE726F22F3F28EA0003F2B8 /* Modals */,
 			);
 			name = Sportsbet;
 			productName = Sportsbet;
@@ -167,13 +160,11 @@
 			buildActionMask = 2147483647;
 			files = (
 				AA000001 /* App.swift in Sources */,
-				AA000002 /* ContentView.swift in Sources */,
 				AA000003 /* CardView.swift in Sources */,
 				AA000004 /* CarouselView.swift in Sources */,
-				AA000005 /* FloatingTabBar.swift in Sources */,
+				AA000005 /* FloatingTabBarView.swift in Sources */,
 				AA000007 /* FeaturedCardView.swift in Sources */,
 				AA000008 /* HeaderView.swift in Sources */,
-				AA000009 /* FavoritesModal.swift in Sources */,
 				AA00000A /* VideoCardView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
